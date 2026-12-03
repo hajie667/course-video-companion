@@ -1,9 +1,15 @@
-# 课程视频关键帧与字幕笔记生成器（Course Keyframe & Note Companion）
+# 教学视频伴侣（Course Video Companion）
 
-> 面向 **Windows 10 / 11 (x64)** 的全离线课程视频关键帧提取、板书去遮挡补全、语音/画面字幕识别与 AI 笔记协作工作台。  
+> 面向 **Windows 10 / 11 (x64)** 的全离线教学视频关键帧提取、板书去遮挡补全、语音/画面字幕识别与 AI 笔记协作工作台。  
 > 支持 **哔哩哔哩（B 站）桌面端、抖音桌面端、任意桌面课程窗口** 边看边录，也支持直接分析本地 MP4 视频。
 
 ![系统总架构](docs/assets/system_architecture.png)
+
+## 界面预览
+
+| 离线录课与报告主界面 | 置顶精简小卡片（自动避让播放区） |
+| :---: | :---: |
+| <img src="docs/assets/companion_main.png" alt="教学视频伴侣主界面" width="440" /> | <img src="docs/assets/companion_mini_card.png" alt="教学视频伴侣精简小卡片" width="260" /> |
 
 ---
 
@@ -35,7 +41,8 @@
 
 ### 方式一：下载便携版（推荐普通用户，免配环境）
 
-1. 前往本仓库的 **[Releases](../../releases)** 页面下载最新版 Windows 便携压缩包（如 `BiliCourseCompanion_v*.zip`），并核对页面附带的 `SHA256`。
+1. 前往本仓库的 **[Releases](../../releases)** 页面下载最新版 Windows 便携压缩包，并核对页面附带的 `SHA256`。
+   - **若为分卷压缩包**（如 `BiliCourseCompanion_v*.zip` + `.z01` / `.z02` ...）：请将**全部分卷文件**下载到同一个文件夹内，使用 **Bandizip** 或 **7-Zip** 仅解压 **`.zip` 主文件**即可自动合并解压完整目录（Windows 自带解压不支持分卷 `.z01`）。
 2. 解压到任意不含特殊权限限制的本地目录，直接双击 `BiliCourseCompanion.exe` 即可启动；也可双击目录内的 **`创建桌面快捷方式.bat`**，一键在桌面生成 **「教学视频伴侣」** 快捷方式（移动便携包位置后重新双击即可更新）。
 3. 使用步骤：
    - 打开 B 站或抖音客户端（或勾选「显示全部桌面窗口」选择任意播放器），在伴侣中点 **「刷新窗口」** 并选中播放窗口；
@@ -123,7 +130,7 @@ Get-Content ".\selftest.json" -Raw -Encoding UTF8
 ├── windows_companion/         # Windows 一体化桌面伴侣、窗口采集、ROI 自动追踪、AI 提示词助手
 ├── browser_extension/         # 实验性 Chromium 网页采集扩展（可选）
 ├── configs/                   # 三类教学场景模板与参数说明
-├── docs/                      # 板书使用文档与系统架构图
+├── docs/                      # 板书使用文档、系统架构图与界面截图
 ├── capture_analysis.py        # 实时采集流分析、字幕带跟踪与关键帧去重
 ├── frame_filter.py            # 场景自适应关键帧筛选与候选去重
 ├── classroom.py               # 传统课堂黑板/投影定位与分区
