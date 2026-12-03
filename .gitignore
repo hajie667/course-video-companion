@@ -1,0 +1,36 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+
+# Local Models & Runtime Caches (download via scripts / Releases)
+.models/
+*.onnx
+*.pth
+*.pt
+*.bin
+
+# Build, Packaging & Runtime Outputs
+build/
+dist/
+outputs/
+*.exe
+*.zip
+*.7z
+*.tar.bz2
+
+# Runtime Secrets & Local State
+.watch-token
+.env
+.env.*
+
+# IDE, OS & Collaboration Metadata
+.vscode/
+.idea/
+.collab/
+.DS_Store
+Thumbs.db

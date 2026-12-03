@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><title>课程视频记录</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <h1>课程视频记录</h1>
+  <p id="video" aria-live="polite">正在读取播放器…</p>
+  <form id="setup">
+    <label>本地连接口令<input id="token" type="password" required autocomplete="off"></label>
+    <label>视频类型<select id="mode"><option value="ppt">PPT 与屏幕录制</option>
+      <option value="animation">教学动画</option><option value="classroom">传统课堂</option></select></label>
+    <label class="inline"><input id="notes" type="checkbox">观看后生成 Obsidian 笔记</label>
+    <label id="path-field" hidden>笔记文件的完整路径
+      <input id="note-path" placeholder="D:\笔记\课程名.md" autocomplete="off"></label>
+    <button id="start" type="submit" disabled>开始记录</button>
+  </form>
+  <div id="actions">
+    <button id="stop" type="button" hidden>结束并生成报告</button>
+    <a id="report" hidden target="_blank" rel="noopener">打开报告</a>
+    <button id="make-note" type="button" hidden>生成笔记</button>
+  </div>
+  <p id="status" role="status"></p>
+  <p id="live"></p>
+  <p id="subtitle-preview"></p>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# Windows x64 / Python 3.12 build reference. Prepare wheels offline; the build script never installs packages.
+av==19.0.1
+onnxruntime==1.32.0
+tokenizers==0.23.3
+easyocr==1.7.2
+shapely==2.2.0
+python-bidi==0.6.11
+pyclipper==1.4.0
+ninja==1.13.2
+sherpa-onnx==1.13.6
+opencc==1.1.9
+numpy==2.5.3
+opencv-python-headless==5.0.0.93
+Pillow==12.3.0
+scipy==1.17.1
+scikit-image==0.26.0
+PyYAML
+# Use matching CPU or CUDA wheels from the same build family (the current venv has +cu118).
+torch==2.7.1
+torchvision==0.22.1
+PyAudioWPatch==0.2.12.9; platform_system == "Windows"
+winrt-runtime==3.2.1; platform_system == "Windows"
+winrt-Windows.Foundation==3.2.1; platform_system == "Windows"
+winrt-Windows.Foundation.Collections==3.2.1; platform_system == "Windows"
+winrt-Windows.Media.Control==3.2.1; platform_system == "Windows"
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.8

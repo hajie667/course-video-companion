@@ -1,0 +1,5 @@
+Pillow>=11.2.1
+winrt-Windows.Media.Control==3.2.1; platform_system == "Windows"
+winrt-Windows.Foundation==3.2.1; platform_system == "Windows"
+winrt-Windows.Foundation.Collections==3.2.1; platform_system == "Windows"
+PyAudioWPatch==0.2.12.9; platform_system == "Windows"

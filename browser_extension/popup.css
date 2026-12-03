@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; font: 14px/1.45 system-ui, sans-serif; }
+body { box-sizing: border-box; margin: 0; padding: 20px; width: 340px; }
+h1 { font-size: 19px; margin: 0 0 8px; }
+p { margin: 0 0 12px; overflow-wrap: anywhere; }
+form, #actions { display: grid; gap: 10px; }
+label { display: grid; gap: 5px; }
+.inline { display: flex; align-items: center; }
+input, select, button, a { font: inherit; }
+input[type="password"], input:not([type]), select { width: 100%; box-sizing: border-box; padding: 6px; }
+button, a { padding: 7px 10px; }
+#actions:not(:empty) { margin-top: 10px; }
+#status { margin-top: 10px; }
+[hidden] { display: none !important; }

@@ -1,0 +1,67 @@
+{
+  "ppt": {
+    "title": "PPT 与屏幕录制",
+    "video": "",
+    "bvid": "", "part": 1, "cid": "",
+    "preview_start_sec": 0, "preview_duration_sec": 90,
+    "keyframes": {
+      "sample_hz": 2, "analysis_width": 640,
+      "blur_kernel": 5, "canny_low": 35, "canny_high": 100,
+      "ignore_regions": [], "pixel_delta": 12,
+      "thresholds": {"hsv": 0.008, "hist": 0.035, "pixel": 0.008, "edge_count": 0.05, "edge_change": 0.07, "ssim": 0.012},
+      "weights": {"hsv": 0.15, "hist": 0.15, "pixel": 0.2, "edge_count": 0.1, "edge_change": 0.2, "ssim": 0.2},
+      "score_threshold": 1.0, "min_votes": 2, "min_changed_area": 0.001,
+      "min_event_gap_sec": 2, "before_window_sec": 2,
+      "stable_score": 0.35, "stable_samples": 2, "max_transition_sec": 4
+    },
+    "subtitles": {
+      "enabled": false, "language": "zh", "roi": [0.02, 0.88, 0.98, 1.0],
+      "sample_hz": 2, "ocr_width": 1920,
+      "canny_low": 40, "canny_high": 120, "join_width": 15,
+      "min_row_edge_pixels": 20, "min_row_height": 8, "padding": 5, "row_merge_gap": 1,
+      "min_confidence": 0.25, "min_width_fraction": 0.0, "cache_pixel_delta": 0.6,
+      "merge_similarity": 0.88, "max_gap_sec": 1.0
+    }
+  },
+  "classroom": {
+    "title": "传统课堂板书录像",
+    "video": "",
+    "bvid": "", "part": 1, "cid": "",
+    "preview_start_sec": 600, "preview_duration_sec": 90,
+    "keyframes": {
+      "sample_hz": 2, "analysis_width": 960,
+      "blur_kernel": 5, "canny_low": 35, "canny_high": 100,
+      "ignore_regions": [], "pixel_delta": 12,
+      "thresholds": {"hsv": 0.008, "hist": 0.035, "pixel": 0.008, "edge_count": 0.05, "edge_change": 0.07, "ssim": 0.012},
+      "weights": {"hsv": 0.15, "hist": 0.15, "pixel": 0.2, "edge_count": 0.1, "edge_change": 0.2, "ssim": 0.2}
+    },
+    "subtitles": {
+      "enabled": true, "language": "zh", "roi": [0.02, 0.88, 0.98, 1.0],
+      "sample_hz": 1, "ocr_width": 1280
+    }
+  },
+  "animation": {
+    "title": "教学动画与演示视频",
+    "video": "",
+    "bvid": "", "part": 1, "cid": "",
+    "preview_start_sec": 330, "preview_duration_sec": 90,
+    "keyframes": {
+      "sample_hz": 2, "analysis_width": 640,
+      "blur_kernel": 5, "canny_low": 35, "canny_high": 100,
+      "ignore_regions": [[0, 0.88, 1, 1]], "pixel_delta": 16,
+      "thresholds": {"hsv": 0.018, "hist": 0.1, "pixel": 0.025, "edge_count": 0.18, "edge_change": 0.2, "ssim": 0.12},
+      "weights": {"hsv": 0.15, "hist": 0.15, "pixel": 0.2, "edge_count": 0.1, "edge_change": 0.2, "ssim": 0.2},
+      "score_threshold": 1.0, "min_votes": 2, "min_changed_area": 0.002,
+      "min_event_gap_sec": 2, "before_window_sec": 2,
+      "stable_score": 0.35, "stable_samples": 2, "max_transition_sec": 3
+    },
+    "subtitles": {
+      "enabled": true, "language": "all", "roi": [0.02, 0.88, 0.98, 1.0],
+      "sample_hz": 2, "ocr_width": 1920,
+      "canny_low": 40, "canny_high": 120, "join_width": 15,
+      "min_row_edge_pixels": 20, "min_row_height": 8, "padding": 5, "row_merge_gap": 1,
+      "min_confidence": 0.25, "min_width_fraction": 0.12, "cache_pixel_delta": 0.6,
+      "merge_similarity": 0.88, "max_gap_sec": 1.0
+    }
+  }
+}

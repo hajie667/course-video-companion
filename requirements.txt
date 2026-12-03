@@ -1,0 +1,10 @@
+av==19.0.1
+onnxruntime==1.32.0
+tokenizers==0.23.3
+easyocr==1.7.2
+shapely==2.2.0
+python-bidi==0.6.11
+pyclipper==1.4.0
+ninja==1.13.2
+sherpa-onnx==1.13.6
+opencc==1.1.9
